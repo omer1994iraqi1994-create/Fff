@@ -1,0 +1,6 @@
+{
+  "name": "رفيق الفجر",
+  "description": "تطبيق إسلامي متخصص بصلاة الفجر فقط: مواقيت دقيقة، تنبيهات وأذان، منبه استيقاظ، سجل ومتابعة يومية، وأذكار الصباح والاستيقاظ باللغة العربية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
